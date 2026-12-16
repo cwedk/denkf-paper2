@@ -1,0 +1,5 @@
+# Copy to config.toml and set the location of the dataset.
+data_root = "/path/to/paper2_data"
+output_dir = "output"
+# Font file used for the published figures (Helvetica); optional.
+# font_file = "/path/to/Helvetica.ttf"

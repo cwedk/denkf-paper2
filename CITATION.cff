@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: >-
+  If you use this code, please cite the article below.
+title: "denkf_paper2: figures of 'Exploring the added value of assimilating satellite altimeter measurements in a North Sea wave model using the Deterministic Ensemble Kalman Filter'"
+type: software
+version: 1.0.0
+license: Apache-2.0
+authors:
+  - family-names: de Korte
+    given-names: C.W.E.
+    affiliation: Delft University of Technology; Deltares
+  - family-names: Verlaan
+    given-names: M.
+    affiliation: Delft University of Technology; Deltares
+  - family-names: Heemink
+    given-names: A. W.
+    affiliation: Delft University of Technology
+  - family-names: Backeberg
+    given-names: B.
+    affiliation: Deltares
+preferred-citation:
+  type: article
+  title: "Exploring the added value of assimilating satellite altimeter measurements in a North Sea wave model using the Deterministic Ensemble Kalman Filter"
+  authors:
+    - family-names: de Korte
+      given-names: C.W.E.
+    - family-names: Verlaan
+      given-names: M.
+    - family-names: Heemink
+      given-names: A. W.
+    - family-names: Backeberg
+      given-names: B.
+  journal: Ocean Dynamics
+  volume: 76
+  start: 102
+  year: 2026
+  doi: 10.1007/s10236-026-01858-9

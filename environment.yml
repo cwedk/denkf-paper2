@@ -1,0 +1,24 @@
+# Conda environment with which the published figures are reproduced exactly.
+#   conda env create -f environment.yml
+#   conda activate denkf_paper2
+#   pip install -e . --no-deps
+name: denkf_paper2
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy=1.26.4
+  - pandas=2.2.2
+  - xarray=2024.10.0
+  - netcdf4=1.6.5
+  - libnetcdf=4.9.2
+  - matplotlib-base=3.7.1
+  - pillow=9.5.0
+  - colorcet=3.0.1
+  - cartopy=0.22.0
+  - shapely=2.0.1
+  - pyproj=3.6.0
+  - proj=9.2.1
+  - geos=3.12.0
+  - scipy
+  - pip

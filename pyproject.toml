@@ -1,0 +1,53 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "denkf_paper2"
+version = "1.0.0"
+description = "Figures of de Korte et al. (2026), Ocean Dynamics 76:102"
+license = { text = "Apache-2.0" }
+requires-python = ">=3.11,<3.13"  # numpy 1.26 has no wheels for Python 3.13
+# Versions with which the published figures are reproduced exactly.
+dependencies = [
+    "numpy==1.26.4",
+    "pandas==2.2.2",
+    "xarray==2024.10.0",
+    "netCDF4==1.6.5",
+    "matplotlib==3.7.1",
+    "pillow==9.5.0",
+    "colorcet==3.0.1",
+    "cartopy==0.22.0",
+]
+
+[project.optional-dependencies]
+dev = ["black", "ruff"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.black]
+target-version = ["py311"]
+
+[tool.ruff]
+target-version = "py311"
+src = ["src"]
+
+[tool.ruff.lint]
+select = [
+    "E",    # pycodestyle errors
+    "W",    # pycodestyle warnings
+    "F",    # pyflakes
+    "I",    # import order
+    "B",    # bugbear
+    "UP",   # pyupgrade
+    "NPY",  # numpy
+    "D",    # docstrings
+]
+ignore = ["E501"]  # line length: left to black
+
+[tool.ruff.lint.pydocstyle]
+convention = "numpy"
+
+[tool.ruff.lint.isort]
+known-first-party = ["denkf_paper2"]

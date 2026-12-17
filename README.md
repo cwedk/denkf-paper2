@@ -25,7 +25,8 @@ cp config.example.toml config.toml   # then set data_root and output_dir
 ## Data
 
 - Model output (SWAN-coarse free run, DEnKF ensemble): the dataset that
-  accompanies the article (4TU.ResearchData), placed at `data_root`.
+  accompanies the article on 4TU.ResearchData. Its files are zip archives.
+  Unpack them all into one folder and set `data_root` to that folder.
 - Obtained from their providers and converted by `preprocessing/`:
   - wave observations at buoys and platforms: Copernicus Marine Service,
     INSITU_GLO_PHYBGCWAV_DISCRETE_MYNRT_013_030

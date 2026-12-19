@@ -8,12 +8,12 @@ license: Apache-2.0
 authors:
   - family-names: de Korte
     given-names: C.W.E.
-    affiliation: Delft University of Technology; Deltares
+    affiliation: Delft University of Technology, Deltares
   - family-names: Verlaan
     given-names: M.
-    affiliation: Delft University of Technology; Deltares
+    affiliation: Delft University of Technology, Deltares
   - family-names: Heemink
-    given-names: A. W.
+    given-names: A.W.
     affiliation: Delft University of Technology
   - family-names: Backeberg
     given-names: B.
@@ -27,7 +27,7 @@ preferred-citation:
     - family-names: Verlaan
       given-names: M.
     - family-names: Heemink
-      given-names: A. W.
+      given-names: A.W.
     - family-names: Backeberg
       given-names: B.
   journal: Ocean Dynamics
